@@ -4,7 +4,7 @@
 
 # PHASE — reversible phase-state computing
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITPA-1.1](https://img.shields.io/badge/license-MITPA--1.1-red.svg)](LICENSE)
 [![impl](https://img.shields.io/badge/impl-phase--vm-blueviolet.svg)](https://github.com/kostyk348/phase-vm)
 [![tests](https://img.shields.io/badge/tests-39%20passing-brightgreen.svg)]()
 [![Release](https://img.shields.io/github/v/release/kostyk348/phase-arch?sort=semver&color=blue)](https://github.com/kostyk348/phase-arch/releases)
@@ -209,4 +209,4 @@ project is a piece of the whole — substrate or direction.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MITPA-1.1 — see [LICENSE](LICENSE).
